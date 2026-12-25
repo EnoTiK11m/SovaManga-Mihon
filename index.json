@@ -1,0 +1,34 @@
+{
+  "name": "SovaManga",
+  "badgeLabel": "SOVA",
+  "signingKey": "1a229084547b48d576c7743f6aec9336a57329edca86aa393ec565cc83f2ee50",
+  "contact": {
+    "website": "https://github.com/EnoTiK11m/SovaManga-Mihon",
+    "discord": null
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "SovaManga",
+        "packageName": "eu.kanade.tachiyomi.extension.ru.sovamanga",
+        "resources": {
+          "apkUrl": "https://github.com/EnoTiK11m/SovaManga-Mihon/releases/download/v1.6.68/SovaManga-1.6.68.apk",
+          "iconUrl": "https://raw.githubusercontent.com/EnoTiK11m/SovaManga-Mihon/repo/icon/sovamanga.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106068",
+        "versionName": "1.6.68",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3438140207503431060",
+            "name": "SovaManga",
+            "language": "ru",
+            "homeUrl": "https://sovamanga.com"
+          }
+        ]
+      }
+    ]
+  },
+  "extensionListUrl": null
+}
