@@ -1,0 +1,11 @@
+SovaManga-Mihon
+Copyright 2026 SovaManga-Mihon contributors
+
+The APK includes code and translation resources from Keiyoushi extensions-source
+(core, the Madara theme and the i18n library), licensed under the Apache License,
+Version 2.0. Upstream code and resources are built from the following revision:
+https://github.com/keiyoushi/extensions-source/tree/450dc063e36ed3cca93ed97d18fbd4a9a4c2f062
+
+The SovaManga module in this repository supplies site-specific selectors,
+strict chapter-date parsing and a reader for ordinary image URLs.
+The Keiyoushi components above are used without source modifications.
